@@ -25,8 +25,3 @@ This app does not include any analytics, advertising, or tracking frameworks. It
 
 ## Contact
 For questions about this privacy policy or the app, use the in-app feedback form: **Settings → Send Feedback**.
-[Optional: add a support email here — YOUR EMAIL]
-
----
-
-> **DRAFT — operator action:** Review this text, host it at a public URL (GitHub Pages, Notion, etc.), and enter that URL in App Store Connect → App Privacy → Privacy Policy URL.
